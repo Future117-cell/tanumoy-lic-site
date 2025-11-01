@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TANUMOY BANERJEE — LIC Agent | CANNING BRANCH</title>
+  <meta name="description" content="TANUMOY BANERJEE — LIC Agent (1203341P) | CANNING BRANCH. Life Insurance policies, advice & service." />
+  <meta name="theme-color" content="#ffd200" />
+  <style>
+    :root{
+      --lic-blue: #0b3571;
+      --lic-blue-2: #0c2c63;
+      --lic-yellow: #ffd200;
+      --card-bg: #ffffff;
+      --soft: rgba(11,53,113,0.06);
+      --max-width: 1200px;
+      --radius: 14px;
+      --glass: rgba(255,255,255,0.85);
+      --shadow-1: 0 10px 30px rgba(11,53,113,0.06);
+      --shadow-2: 0 18px 40px rgba(11,53,113,0.08);
+      --shadow-3: 0 24px 60px rgba(11,53,113,0.14);
+      --bg-1: radial-gradient(1200px 400px at 10% 10%, rgba(11,53,113,0.06), transparent 10%);
+      --bg-2: radial-gradient(1000px 380px at 90% 90%, rgba(255,210,0,0.08), transparent 8%);
+      --bg-3: conic-gradient(from 210deg at 70% 30%, rgba(11,53,113,0.10), rgba(255,210,0,0.10), rgba(11,53,113,0.10));
+      font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; color:#102034;
+      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+      background: var(--bg-1), var(--bg-2), linear-gradient(180deg,#fbfdff 0%, #f3f7fb 50%, #eef6ff 100%);
+      min-height:100%; padding-bottom:40px; perspective: 1200px; overflow-x:hidden;
+    }
+
+    /* Decorative layered background (extra depth) */
+    .depth-bg{
+      position:fixed; inset:-10vmax; z-index:-2; pointer-events:none; filter:saturate(1.1);
+      background:
+        radial-gradient(40vmax 30vmax at 15% -5%, rgba(11,53,113,0.08), transparent 50%),
+        radial-gradient(35vmax 28vmax at 110% 85%, rgba(255,210,0,0.12), transparent 45%),
+        var(--bg-3);
+      opacity:.5;
+      transform: translateZ(-80px) scale(1.05);
+    }
+
+    /* decorative top wave + pattern */
+    .hero-bg { position:relative; background: linear-gradient(90deg, rgba(11,53,113,0.08), rgba(255,210,0,0.03)); border-radius: 0 0 18px 18px; margin: 18px auto 0; max-width: var(--max-width); overflow:visible; box-shadow: var(--shadow-1); padding:20px; transform-style: preserve-3d; }
+    .container{ max-width:var(--max-width); margin:18px auto; padding:20px; transform-style: preserve-3d; }
+
+    /* Top centered logo bar */
+    .top-strip{ display:flex; justify-content:center; align-items:center; gap:14px; padding:14px 0 6px; max-width:var(--max-width); margin:0 auto; transform: translateZ(10px); }
+    .top-strip img{ height:84px; width:auto; display:block; filter:drop-shadow(0 6px 10px rgba(11,53,113,0.08)); }
+    .top-tag{ color:var(--lic-blue); font-weight:700; font-size:13px; margin-top:6px; text-align:center; opacity:0.95; }
+
+    /* header card (nav / title) */
+    header.site-header{ display:flex; align-items:center; gap:18px; background: linear-gradient(180deg, rgba(11,53,113,0.98), rgba(11,53,113,0.95)); color:#fff; padding:16px 22px; border-radius:12px; margin-top:12px; box-shadow: 0 12px 30px rgba(11,53,113,0.12); transform: translateZ(20px) rotateX(0.5deg); will-change: transform; }
+    header img.logo-img{ height:56px; width:auto; border-radius:8px; background:#fff; padding:4px; }
+    header h1{ margin:0; font-size:20px; letter-spacing:0.2px; }
+    header p{ margin:0; font-size:13px; opacity:0.95; }
+
+    /* layout */
+    .main{ display:grid; grid-template-columns: 340px 1fr; gap:28px; margin-top:22px; align-items:start; }
+
+    /* left profile card */
+    .card{ background: linear-gradient(180deg,var(--card-bg), #fbfeff); border-radius:14px; padding:20px; box-shadow: var(--shadow-2); border: 1px solid rgba(11,53,113,0.03); transform-style: preserve-3d; transition: transform .25s ease, box-shadow .25s ease; }
+    .card.tilt:hover{ transform: translateY(-6px) rotateX(3deg) rotateY(-3deg); box-shadow: var(--shadow-3); }
+    .profile-photo{ text-align:center; }
+    .profile-photo img{ width:220px; height:220px; object-fit:cover; border-radius:12px; border:6px solid #fff; box-shadow: 0 18px 30px rgba(11,53,113,0.08); transform: translateY(-6px) translateZ(12px); }
+    .agent-name{ text-align:center; margin-top:6px; }
+    .agent-name h2{ margin:6px 0 2px; font-size:20px; color:var(--lic-blue); }
+    .agent-name small{ display:block; color:#556; margin-top:6px; font-size:13px; }
+    .agent-name .roleline{ color:#2b4a6d; font-weight:700; margin-top:8px; }
+
+    .contact-list{ margin-top:14px; display:grid; gap:10px; }
+    .contact-item{ display:flex; gap:10px; align-items:center; padding:12px 14px; border-radius:12px; background: linear-gradient(180deg,#fff,#fbfeff); border:1px solid rgba(11,53,113,0.04); font-size:14px; box-shadow: 0 6px 18px rgba(11,53,113,0.03); }
+    .contact-item .k{ min-width:150px; color:var(--lic-blue); font-weight:800; }
+
+    .btn{ display:inline-flex; gap:10px; align-items:center; justify-content:center; padding:12px 16px; border-radius:12px; cursor:pointer; border:0; font-weight:800; text-decoration:none; box-shadow: 0 8px 20px rgba(11,53,113,0.06); transform-style:preserve-3d; }
+    .btn-primary{ background: linear-gradient(180deg,var(--lic-yellow), #ffca00); color:var(--lic-blue); transform: translateZ(0); transition: transform .18s ease, box-shadow .18s ease; }
+    .btn-primary:hover{ transform: translateY(-6px) rotateX(6deg); box-shadow: 0 24px 40px rgba(11,53,113,0.14); }
+    .btn-outline{ background:transparent; color:var(--lic-blue); border:2px solid rgba(11,53,113,0.08); font-weight:700; }
+
+    .badge{ display:inline-block; font-weight:800; font-size:13px; color:var(--lic-blue); background:#fff6d1; padding:8px 12px; border-radius:999px; }
+
+    /* right column hero & content */
+    .hero{ background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(250,252,255,0.95)); border-radius:14px; padding:22px; display:flex; gap:18px; align-items:center; justify-content:space-between; box-shadow: var(--shadow-2); border: 1px solid rgba(11,53,113,0.03); transform: translateZ(16px); }
+    .hero .left{ max-width:70%; }
+    .hero h3{ margin:0 0 8px; color:var(--lic-blue); font-size:20px; }
+    .hero p{ margin:0; color:#33495f; line-height:1.45; }
+
+    .services{ margin-top:18px; display:grid; grid-template-columns: 1fr 1fr; gap:14px; }
+    .service{ background: linear-gradient(180deg,#fff,#fbfeff); padding:18px; border-radius:12px; border:1px solid rgba(11,53,113,0.03); box-shadow: 0 10px 26px rgba(11,53,113,0.04); transition: transform .25s ease, box-shadow .25s ease; }
+    .service:hover{ transform: translateY(-6px) rotateX(3deg) rotateY(2deg); box-shadow: var(--shadow-3); }
+
+    .policies-card{ margin-top:18px; padding:18px; border-radius:12px; background:linear-gradient(180deg,#fff,#fbfeff); border:1px solid rgba(11,53,113,0.03); box-shadow: 0 12px 30px rgba(11,53,113,0.04); transform-style: preserve-3d; }
+    .policies { display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+
+    footer.site-footer{ margin-top:28px; padding:18px; text-align:center; color:#566; font-size:13px; transform: translateZ(6px); }
+
+    /* responsive */
+    @media (max-width:1024px){ .main{ grid-template-columns: 1fr; } .hero{ flex-direction:column; align-items:flex-start; } .hero .left{ max-width:100%; } .services{ grid-template-columns: 1fr; } .contact-item .k{ min-width:120px; } }
+    @media (max-width:480px){ body{ padding-bottom:60px; } header.site-header{ padding:14px 16px; } .top-strip img{ height:72px; } .profile-photo img{ width:180px;height:180px; } .hero{ padding:16px; } .service{ padding:16px; } .btn{ padding:12px 14px; }
+      .chat-window{ right:10px; bottom:72px; width:92vw; height:68vh; }
+      .chat-launcher{ right:12px; bottom:12px; }
+    }
+
+    /* subtle floating background pattern (decorative) */
+    .bg-pattern { pointer-events:none; position:fixed; inset:0; z-index:-1; opacity:0.06; background-image:
+        radial-gradient(circle at 10% 20%, rgba(11,53,113,0.08) 0 2px, transparent 3px),
+        linear-gradient(45deg, rgba(255,210,0,0.03) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(11,53,113,0.02) 25%, transparent 25%);
+      background-size: 60px 60px, 120px 120px, 120px 120px; mix-blend-mode: multiply; transform: translateZ(-60px); will-change: transform; }
+
+    /* Click pop animation */
+    .pop{ animation: pop .35s cubic-bezier(.17,.67,.32,1.34); }
+    @keyframes pop{ 0%{transform:scale(1) translateZ(0)} 40%{transform:scale(1.05) translateZ(12px)} 100%{transform:scale(1) translateZ(0)} }
+
+    /* Chatbot */
+    .chat-launcher{ position:fixed; right:18px; bottom:18px; z-index:9999; border:none; border-radius:999px; padding:14px 16px; cursor:pointer; background: linear-gradient(180deg,var(--lic-blue), #072a57); color:#fff; font-weight:800; box-shadow: 0 16px 36px rgba(11,53,113,0.22); display:flex; align-items:center; gap:10px; }
+    .chat-window{ position:fixed; right:18px; bottom:78px; width:340px; max-width:95vw; height:480px; max-height:70vh; background:#fff; border:1px solid rgba(11,53,113,0.08); border-radius:14px; box-shadow: 0 24px 70px rgba(11,53,113,0.28); display:none; flex-direction:column; overflow:hidden; z-index:9998; transform: translateZ(24px) rotateX(0.5deg); }
+    .chat-window.open{ display:flex; }
+    .chat-header{ background: linear-gradient(180deg,var(--lic-blue), #092d5c); color:#fff; padding:12px 14px; display:flex; align-items:center; justify-content:space-between; }
+    .chat-body{ padding:12px; flex:1; overflow:auto; background: linear-gradient(180deg,#f9fbff,#fff); }
+    .msg{ margin:8px 0; max-width:80%; padding:10px 12px; border-radius:12px; font-size:14px; line-height:1.35; box-shadow: 0 6px 16px rgba(11,53,113,0.08); }
+    .bot{ background:#eef5ff; color:#0b2b57; border:1px solid rgba(11,53,113,0.08); }
+    .user{ background:#fff6d1; color:#3a2a00; border:1px solid rgba(255,210,0,0.3); margin-left:auto; }
+    .chat-footer{ padding:10px; border-top:1px solid rgba(11,53,113,0.08); display:grid; gap:8px; }
+    .chat-input{ display:flex; gap:8px; }
+    .chat-input input{ flex:1; padding:10px 12px; border-radius:12px; border:1px solid rgba(11,53,113,0.15); font-size:14px; }
+    .chat-input button{ padding:10px 12px; border-radius:12px; border:0; font-weight:800; background:var(--lic-yellow); color:var(--lic-blue); cursor:pointer; }
+    .chips{ display:flex; gap:8px; flex-wrap:wrap; }
+    .chip{ background:#f1f6ff; border:1px solid rgba(11,53,113,0.12); padding:8px 10px; border-radius:999px; cursor:pointer; font-size:12px; }
+
+    /* reveal on scroll */
+    .reveal-3d{ opacity:0; transform: translateY(16px) rotateX(2deg) scale(0.98); transition: opacity .5s ease, transform .6s ease; }
+    .reveal-3d.in{ opacity:1; transform: translateY(0) rotateX(0) scale(1); }
+
+    /* Welcome overlay */
+    .welcome-screen{ position:fixed; inset:0; z-index:10000; display:flex; align-items:center; justify-content:center; background:
+        radial-gradient(1200px 600px at 50% 0%, rgba(255,210,0,0.18), transparent 50%),
+        linear-gradient(160deg, #ffffff 0%, #f2f7ff 100%);
+      backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+      transition: opacity .5s ease, visibility .5s ease; }
+    .welcome-screen.hidden{ opacity:0; visibility:hidden; }
+    .welcome-card{ width:min(680px, 92vw); border-radius:18px; padding:28px 22px; text-align:center; background:linear-gradient(180deg,#fff, #f8fbff); border:1px solid rgba(11,53,113,0.08); box-shadow: 0 30px 80px rgba(11,53,113,0.18); transform: translateZ(40px) scale(0.98); animation: welcomePop .6s cubic-bezier(.2,.8,.2,1); }
+    .welcome-title{ font-size: clamp(22px, 4vw, 30px); margin: 8px 0 4px; color: var(--lic-blue); letter-spacing:.3px; }
+    .welcome-sub{ color:#335; margin:0 0 14px; font-size: clamp(14px, 2.6vw, 16px); }
+    .welcome-actions{ display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:10px; }
+    .welcome-logo{ width:88px; height:auto; border-radius:10px; box-shadow: 0 10px 24px rgba(11,53,113,0.12); }
+    @keyframes welcomePop{ from{opacity:0; transform:translateZ(40px) scale(.96)} to{opacity:1; transform:translateZ(40px) scale(1)} }
+
+    /* Reduce motion for accessibility */
+    @media (prefers-reduced-motion: reduce){
+      .reveal-3d{ transition:none; }
+      .card.tilt:hover, .service:hover, .btn-primary:hover{ transform:none; }
+      .pop{ animation:none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="depth-bg" aria-hidden="true"></div>
+  <div class="bg-pattern" aria-hidden="true"></div>
+
+  <!-- Welcome Overlay -->
+  <div class="welcome-screen" id="welcome" role="dialog" aria-modal="true" aria-label="Welcome">
+    <div class="welcome-card">
+      <img src="lic-logo.jpg" alt="LIC - Life Insurance Corporation of India" class="welcome-logo" loading="lazy" width="88" height="88"/>
+      <h2 class="welcome-title">Welcome to Tanumoy Banerjee — LIC Advisor</h2>
+      <p class="welcome-sub">Your welfare is our responsibility. Get trustworthy advice on Term, Endowment, Pension and more — with quick human support.</p>
+      <div class="welcome-actions">
+        <button class="btn btn-primary" id="enterSite" aria-label="Enter site">Enter</button>
+        <a class="btn btn-outline" href="#lic-policies">View LIC Policies</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top centered LIC logo & tagline -->
+  <div class="top-strip" role="banner" aria-hidden="false">
+    <img src="lic-logo.jpg" alt="LIC - Life Insurance Corporation of India" loading="lazy" width="168" height="84"/>
+    <div class="top-tag">योगक्षेमं वहाम्यहम् — Your welfare is our responsibility</div>
+  </div>
+
+  <div class="container">
+    <header class="site-header" role="banner" aria-label="Header">
+      <img src="lic-logo.jpg" alt="LIC logo small" class="logo-img" loading="lazy" width="56" height="56">
+      <div>
+        <h1>TANUMOY BANERJEE — LIFE INSURANCE AGENT & INSURANCE ADVISOR</h1>
+        <p>LIC Agent | License: <strong>1203341P</strong> • CANNING BRANCH</p>
+      </div>
+    </header>
+
+    <main class="main" role="main">
+      <!-- Left Column -->
+      <aside class="card tilt reveal-3d" aria-label="Agent profile">
+        <div class="profile-photo">
+          <img src="profile.jpg" alt="Profile photo of Tanumoy Banerjee" loading="lazy" width="220" height="220">
+        </div>
+
+        <div class="agent-name">
+          <h2>TANUMOY BANERJEE</h2>
+          <small>LIC Agent — CANNING BRANCH</small>
+          <div class="roleline">Insurance Advisor</div>
+        </div>
+
+        <div class="contact-list" aria-label="Contact details">
+          <div class="contact-item"><div class="k">Agency Code</div><div>LIC1203341P</div></div>
+          <div class="contact-item"><div class="k">License</div><div>1203341P</div></div>
+          <div class="contact-item"><div class="k">Appointment Serial No.</div><div>402201506551</div></div>
+          <div class="contact-item"><div class="k">Authorization From</div><div>01/04/2018</div></div>
+          <div class="contact-item"><div class="k">Branch</div><div>CANNING BRANCH</div></div>
+          <div class="contact-item"><div class="k">Address</div>
+            <div>
+              C/O-UJJAL BANERJEE<br>
+              NO-1 DIGHIRPAR, NEAR NONA GHERI, P.O-CANNING,<br>
+              DIST- SOUTH 24 PGS
+            </div>
+          </div>
+          <div class="contact-item"><div class="k">Email</div><div><a href="mailto:banerjee.tanumoy66@gmail.com">banerjee.tanumoy66@gmail.com</a></div></div>
+          <div class="contact-item"><div class="k">Contact</div>
+            <div>
+              <div><a href="tel:+918927052898">+91 89270 52898</a></div>
+              <div style="font-size:13px;color:#566">Alt: <a href="tel:+919126627847">+91 91266 27847</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:16px; display:flex; gap:12px; flex-wrap:wrap;">
+          <a class="btn btn-primary pop" id="btnEmail" href="mailto:banerjee.tanumoy66@gmail.com">Email Now</a>
+          <a class="btn btn-outline pop" id="btnCall" href="tel:+918927052898">Call</a>
+          <a class="btn btn-outline pop" id="btnWAProfile" href="#">WhatsApp</a>
+        </div>
+
+        <div style="margin-top:16px; display:flex; gap:10px; align-items:center;">
+          <div class="badge">LIC Agent</div>
+          <div style="font-weight:700; color:var(--lic-blue);">1203341P</div>
+        </div>
+
+      </aside>
+
+      <!-- Right Column -->
+      <section>
+        <div class="hero reveal-3d" role="region" aria-label="Hero">
+          <div class="left">
+            <h3>Trusted LIC advisor — Personal & Family Life Cover</h3>
+            <p>Helping families plan for the future — Endowment plans, Term assurance, Pension, ULIPs, Health riders and more. Transparent guidance, LIC-authorized services and claim assistance.</p>
+            <div style="margin-top:14px; display:flex; gap:12px; flex-wrap:wrap;">
+              <a class="btn btn-primary pop" id="btnConsult">Request Consultation</a>
+              <a class="btn btn-outline pop" href="#lic-policies">LIC Policies</a>
+            </div>
+          </div>
+          <div style="text-align:right; transform: translateZ(12px);">
+            <img src="lic-logo.jpg" alt="LIC logo" style="width:120px;height:auto;border-radius:8px;" loading="lazy" width="120" height="120">
+          </div>
+        </div>
+
+        <div class="card reveal-3d" style="margin-top:18px;">
+          <h3 style="margin:0 0 12px; color:var(--lic-blue);">Services Provided</h3>
+          <div class="services" role="list">
+            <div class="service" role="listitem">
+              <h4>Term Assurance</h4>
+              <p>Comprehensive term plans for family income & liabilities.</p>
+            </div>
+            <div class="service" role="listitem">
+              <h4>Endowment & Money Back</h4>
+              <p>Savings-oriented plans offering maturity benefits and bonuses.</p>
+            </div>
+            <div class="service" role="listitem">
+              <h4>Pension & Retirement</h4>
+              <p>Retirement income planning with LIC pension schemes.</p>
+            </div>
+            <div class="service" role="listitem">
+              <h4>Health Riders & Add-ons</h4>
+              <p>Enhance your base cover with critical illness and medical riders.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="policies-card reveal-3d" id="lic-policies">
+          <h3 style="margin:0 0 10px; color:var(--lic-blue);">Policies & Terms</h3>
+          <p style="margin:0 0 12px; color:#475c73;">Click the links below to review official LIC policy pages, terms & conditions and consumer information. For authoritative policy wording always consult LIC India official documentation.</p>
+          <div class="policies">
+            <a class="btn btn-outline pop" href="https://www.licindia.in" target="_blank" rel="noopener">LIC Official Homepage</a>
+            <a class="btn btn-outline pop" href="https://www.licindia.in/Products" target="_blank" rel="noopener">LIC Policies</a>
+          </div>
+        </div>
+
+        <footer class="site-footer reveal-3d">
+          © TANUMOY BANERJEE — LIC Agent & Insurance Advisor | License: 1203341P • CANNING BRANCH — <a href="https://www.licindia.in" target="_blank" rel="noopener" style="color:var(--lic-blue);text-decoration:none;">LIC Official</a>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <!-- Customer Support Chatbot -->
+  <button class="chat-launcher" id="chatToggle" aria-haspopup="dialog" aria-expanded="false" aria-controls="chatWindow" title="Chat with support">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v8Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Support
+  </button>
+  <section class="chat-window" id="chatWindow" role="dialog" aria-label="Customer support chatbot">
+    <div class="chat-header">
+      <strong>LIC Support • Tanumoy</strong>
+      <button id="chatClose" style="background:transparent;border:0;color:#fff;font-weight:800;cursor:pointer" aria-label="Close chat">✕</button>
+    </div>
+    <div class="chat-body" id="chatBody">
+      <div class="msg bot">Namaste! I’m your LIC support assistant for Tanumoy Banerjee. How can I help today?</div>
+      <div class="chips">
+        <span class="chip">Policy enquiry</span>
+        <span class="chip">Premium payment</span>
+        <span class="chip">Claim status</span>
+        <span class="chip">Consultation</span>
+        <span class="chip">Buy a policy</span>
+        <span class="chip">Talk to human</span>
+      </div>
+    </div>
+    <div class="chat-footer">
+      <div class="chat-input">
+        <input id="chatText" type="text" placeholder="Type your question..." aria-label="Type your question">
+        <button id="chatSend">Send</button>
+      </div>
+      <small style="color:#7a8aa0">For official policy wordings, always refer to LIC India. For faster help, we can move to WhatsApp.</small>
+    </div>
+  </section>
+
+  <script>
+    /* --- Welcome Logic --- */
+    const welcome = document.getElementById('welcome');
+    const enterBtn = document.getElementById('enterSite');
+    const greeted = sessionStorage.getItem('welcomed');
+    function hideWelcome(){ welcome.classList.add('hidden'); sessionStorage.setItem('welcomed','1'); }
+    if(greeted){ welcome.classList.add('hidden'); } else {
+      // auto dismiss after 2.8s, but allow manual enter immediately
+      const auto = setTimeout(hideWelcome, 2800);
+      enterBtn.addEventListener('click', ()=>{ clearTimeout(auto); hideWelcome(); });
+      welcome.addEventListener('click', (e)=>{ if(e.target === welcome){ clearTimeout(auto); hideWelcome(); } });
+    }
+
+    /* --- WhatsApp Helpers --- */
+    const PRIMARY_WA = '918927052898'; // +91 89270 52898
+    const ALT_WA = '919126627847';     // +91 91266 27847
+    function openWhatsApp(prefill){
+      const msg = encodeURIComponent(prefill || 'Hello Tanumoy, I would like to request a consultation.');
+      const url = `https://wa.me/${PRIMARY_WA}?text=${msg}`;
+      window.open(url, '_blank', 'noopener');
+    }
+
+    // Hook up buttons
+    const btnConsult = document.getElementById('btnConsult');
+    if(btnConsult){ btnConsult.addEventListener('click', ()=> openWhatsApp('Hello Tanumoy, I want to schedule an LIC consultation.')); }
+    const btnWAProfile = document.getElementById('btnWAProfile');
+    if(btnWAProfile){ btnWAProfile.addEventListener('click', ()=> openWhatsApp('Hello Tanumoy, I need assistance regarding LIC policies.')); }
+
+    /* --- Click pop feedback --- */
+    document.addEventListener('click', (e)=>{
+      const t = e.target.closest('.btn, .service, .card');
+      if(!t) return;
+      t.classList.remove('pop'); void t.offsetWidth; t.classList.add('pop');
+    });
+
+    /* --- Scroll parallax for background + subtle header tilt --- */
+    const bg = document.querySelector('.bg-pattern');
+    const header = document.querySelector('header.site-header');
+    window.addEventListener('scroll', ()=>{
+      const y = window.scrollY || 0;
+      if(bg){ bg.style.transform = `translateY(${y * -0.08}px) translateZ(-60px)`; }
+      if(header){ header.style.transform = `translateZ(20px) rotateX(${Math.min(4, y*0.02)}deg)`; }
+    }, {passive:true});
+
+    /* --- Reveal on scroll --- */
+    const revealEls = document.querySelectorAll('.reveal-3d');
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(ent=>{ if(ent.isIntersecting) ent.target.classList.add('in'); });
+    }, {threshold: 0.15});
+    revealEls.forEach(el=> io.observe(el));
+
+    /* --- Simple tilt effect on mouse move for .tilt cards --- */
+    document.querySelectorAll('.tilt').forEach(card=>{
+      card.addEventListener('mousemove', (e)=>{
+        const r = card.getBoundingClientRect();
+        const cx = e.clientX - r.left; const cy = e.clientY - r.top;
+        const rx = ((cy / r.height) - 0.5) * -6; // rotateX
+        const ry = ((cx / r.width) - 0.5) * 6;  // rotateY
+        card.style.transform = `rotateX(${rx}deg) rotateY(${ry}deg)`;
+      });
+      card.addEventListener('mouseleave', ()=>{ card.style.transform = ''; });
+    });
+
+    /* --- Chatbot Logic --- */
+    const chatToggle = document.getElementById('chatToggle');
+    const chatClose = document.getElementById('chatClose');
+    const chatWindow = document.getElementById('chatWindow');
+    const chatBody = document.getElementById('chatBody');
+    const chatText = document.getElementById('chatText');
+    const chatSend = document.getElementById('chatSend');
+
+    function toggleChat(open){
+      const isOpen = open !== undefined ? open : !chatWindow.classList.contains('open');
+      chatWindow.classList.toggle('open', isOpen);
+      chatToggle.setAttribute('aria-expanded', String(isOpen));
+      if(isOpen) chatText.focus();
+    }
+    chatToggle.addEventListener('click', ()=> toggleChat());
+    chatClose.addEventListener('click', ()=> toggleChat(false));
+
+    function addMsg(text, who='bot'){
+      const d = document.createElement('div');
+      d.className = `msg ${who}`;
+      d.textContent = text;
+      chatBody.appendChild(d);
+      chatBody.scrollTop = chatBody.scrollHeight;
+      return d;
+    }
+
+    function botReply(intent){
+      switch(intent){
+        case 'policy enquiry':
+          addMsg('Please share the policy name/number (if any) and your query. For authorized details, you can also visit LIC → Products.');
+          break;
+        case 'premium payment':
+          addMsg('You can pay premiums via LIC Online Payments. Would you like me to send you the official link here or on WhatsApp?');
+          break;
+        case 'claim status':
+          addMsg('For claim status, please share policy number, claimant name, and date of filing (approx.). I can connect you to Tanumoy on WhatsApp for faster assistance.');
+          break;
+        case 'consultation':
+          addMsg('Opening WhatsApp to book a consultation with Tanumoy...');
+          openWhatsApp('Hi, I want to book a consultation.');
+          break;
+        case 'buy a policy':
+          addMsg('Great! Please tell me your age, coverage goal, and budget. I can suggest Term, Endowment/Money Back, or Pension options.');
+          break;
+        case 'talk to human':
+          addMsg('Connecting you to Tanumoy on WhatsApp…');
+          openWhatsApp('Hello Tanumoy, I would like to talk to you.');
+          break;
+        default:
+          addMsg('Thanks! I will pass this to Tanumoy. If you prefer, I can move this chat to WhatsApp for quicker replies. Type "Consultation" or click the button below.');
+      }
+    }
+
+    document.querySelectorAll('.chip').forEach(c=>{
+      c.addEventListener('click', ()=>{
+        const txt = c.textContent.trim();
+        addMsg(txt, 'user');
+        botReply(txt.toLowerCase());
+      });
+    });
+
+    function handleSend(){
+      const val = chatText.value.trim();
+      if(!val) return;
+      addMsg(val, 'user');
+      chatText.value='';
+      const key = val.toLowerCase();
+      if(key.includes('consult')) botReply('consultation');
+      else if(key.includes('premium')) botReply('premium payment');
+      else if(key.includes('claim')) botReply('claim status');
+      else if(key.includes('policy')) botReply('policy enquiry');
+      else if(key.includes('human') || key.includes('agent') || key.includes('call')) botReply('talk to human');
+      else if(key.includes('buy')) botReply('buy a policy');
+      else botReply('other');
+    }
+    chatSend.addEventListener('click', handleSend);
+    chatText.addEventListener('keydown', (e)=>{ if(e.key==='Enter'){ e.preventDefault(); handleSend(); }});
+
+    // Accessibility: close chat with Escape
+    window.addEventListener('keydown', (e)=>{ if(e.key==='Escape' && chatWindow.classList.contains('open')) toggleChat(false); });
+  </script>
+</body>
+</html>
